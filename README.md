@@ -27,6 +27,3 @@ I also have experience with:
 - EyeNote: Still on planning stage, but repo coming soon.
 
 
-## GitHub Activity
-
-[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=Vinianonymous&layout=pie&langs_count=9&theme=dark_github)](https://github-stats-extended.vercel.app/api/top-langs?username=Vinianonymous&layout=pie&langs_count=9&theme=dark_github) [![GitHub Stats](https://github-stats-extended.vercel.app/api?username=Vinianonymous&custom_title=See%20how%20much%20room%20I%20have%20for%20improvement%21&show=reviews%2Cdiscussions_started%2Cdiscussions_answered%2Cprs_merged%2Cprs_merged_percentage%2Cprs_commented%2Cprs_reviewed%2Cissues_commented%2Ccontributions%2Call_time_contribs&show_icons=true&include_all_commits=true&theme=dark_github)](https://github-stats-extended.vercel.app/api?username=Vinianonymous&custom_title=See%20how%20much%20room%20I%20have%20for%20improvement%21&show=reviews%2Cdiscussions_started%2Cdiscussions_answered%2Cprs_merged%2Cprs_merged_percentage%2Cprs_commented%2Cprs_reviewed%2Cissues_commented%2Ccontributions%2Call_time_contribs&show_icons=true&include_all_commits=true&theme=dark_github)
